@@ -1,0 +1,436 @@
+<!doctype html>
+<!--
+  ============================================================
+  HOW TO EDIT THIS PAGE  (full guide: README.md)
+  - Every section starts with a big "SECTION:" comment. Use Cmd+F to jump to it.
+  - To add an item, copy the TEMPLATE inside that section, paste it, change the text.
+  - Colours, spacing and fonts live in assets/css/style.css (top of the file).
+  - Email / LinkedIn / resume links appear twice (hero + contact):
+    use Find & Replace so both stay in sync.
+  ============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sriramanan Navaneetha Krishnan | Materials Science & Semiconductor Memory</title>
+  <meta name="description" content="Sriramanan Navaneetha Krishnan, M.S. student in Materials Science & Engineering at National Chung Hsing University. CBRAM device simulation and semiconductor process engineering (Micron intern).">
+  <meta property="og:title" content="Sriramanan Navaneetha Krishnan | Materials Science & Semiconductor Memory">
+  <meta property="og:description" content="M.S. Materials Science & Engineering (NCHU). CBRAM simulation research and process engineering experience at Micron.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0c0c16">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">Sriramanan Navaneetha Krishnan</a>
+    <nav>
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===================== SECTION: HERO (name, intro, buttons) =====================
+       Links used here and in CONTACT: email, LinkedIn, GitHub, resume PDF. -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">M.S. Materials Science &amp; Engineering · NCHU</p>
+        <h1>Sriramanan Navaneetha Krishnan</h1>
+        <p class="zh" lang="zh-Hant">陳斯然</p>
+        <p class="lede">
+          Materials science graduate student working on <strong>semiconductor memory</strong>:
+          simulating resistive switching in <strong>Ag/HfO<sub>2</sub>/Pt CBRAM</strong> devices,
+          with hands-on fab experience from a <strong>process engineering internship at Micron</strong>.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="assets/Resume-Sriramanan-N.pdf" target="_blank" rel="noopener">Download resume ↓</a>
+          <a class="btn" href="mailto:sriramanan646@gmail.com">Email</a>
+          <a class="btn" href="https://www.linkedin.com/in/sri-ramanan" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/sriramanan2002" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <ul class="facts">
+          <li><span>Focus</span>Emerging memory · Thin films</li>
+          <li><span>Based in</span>Taichung, Taiwan</li>
+          <li><span>Graduating</span>Jan 2028</li>
+        </ul>
+      </div>
+
+      <!-- CBRAM figure (inline SVG drawing). Only change the <figcaption> text unless you are editing the drawing. -->
+      <figure class="fig">
+        <svg viewBox="0 0 400 480" role="img" aria-labelledby="figT figD">
+          <title id="figT">Ag/HfO₂/Pt CBRAM cell cross-section and schematic I–V curve</title>
+          <desc id="figD">Cross-section of a CBRAM cell: an Ag top electrode, HfO₂ switching layer with Ag+ ions and a conductive Ag filament, and a Pt bottom electrode connected to a voltage source. Below, a schematic bipolar I–V curve showing SET at positive bias to the compliance current and RESET at negative bias.</desc>
+          <defs>
+            <linearGradient id="gAg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#d4d5ff"/><stop offset="1" stop-color="#b8baff"/>
+            </linearGradient>
+            <linearGradient id="gHfo" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#c9e8ff" stop-opacity=".16"/><stop offset="1" stop-color="#c9e8ff" stop-opacity=".06"/>
+            </linearGradient>
+            <linearGradient id="gPt" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#6666ff"/><stop offset="1" stop-color="#4747c7"/>
+            </linearGradient>
+            <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+              <circle cx="2" cy="2" r=".8" fill="#c9e8ff" opacity=".22"/>
+            </pattern>
+            <filter id="glow" x="-80%" y="-20%" width="260%" height="140%">
+              <feGaussianBlur stdDeviation="3" result="b"/>
+              <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+            <marker id="arr" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+              <path d="M0 0 L6 3 L0 6 Z" fill="#b9f0d7"/>
+            </marker>
+            <marker id="arrP" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+              <path d="M0 0 L6 3 L0 6 Z" fill="#b8baff"/>
+            </marker>
+          </defs>
+
+          <text x="0" y="14" class="f-title">FIG.1  CBRAM CELL · CROSS-SECTION</text>
+          <text x="400" y="14" class="f-small" text-anchor="end">not to scale</text>
+
+          <!-- layers -->
+          <rect x="60" y="40" width="240" height="40" rx="3" class="ag"/>
+          <text x="72" y="64" class="f-lbl">Ag</text>
+          <text x="96" y="64" class="f-lbl" opacity=".6">active electrode</text>
+
+          <rect x="60" y="80" width="240" height="120" class="hfo"/>
+          <rect x="60" y="80" width="240" height="120" fill="url(#dots)"/>
+          <text x="290" y="192" class="f-lbl-w" text-anchor="end">HfO₂</text>
+
+          <rect x="60" y="200" width="240" height="36" rx="3" class="pt"/>
+          <text x="72" y="222" class="f-lbl-w">Pt</text>
+          <text x="94" y="222" class="f-lbl-w" opacity=".7">inert electrode</text>
+
+          <!-- complete filament (LRS) -->
+          <path d="M112 80 L146 80 L136 140 L133 200 L125 200 L122 140 Z" class="fil"/>
+          <!-- ruptured filament (HRS) -->
+          <path d="M214 80 L238 80 L231 126 L221 126 Z" class="fil-part"/>
+          <line x1="226" y1="132" x2="226" y2="194" class="dim" stroke-dasharray="2 3" marker-start="url(#arr)" marker-end="url(#arr)"/>
+          <text x="232" y="166" class="f-dim">gap</text>
+
+          <!-- Ag+ ions drifting toward Pt -->
+          <g>
+            <circle cx="176" cy="112" r="6" class="ion"/><text x="176" y="115" class="ion-t">+</text>
+            <line x1="176" y1="121" x2="176" y2="136" stroke="#b8baff" stroke-width="1" marker-end="url(#arrP)"/>
+            <circle cx="190" cy="164" r="6" class="ion"/><text x="190" y="167" class="ion-t">+</text>
+            <line x1="190" y1="173" x2="190" y2="188" stroke="#b8baff" stroke-width="1" marker-end="url(#arrP)"/>
+            <circle cx="268" cy="138" r="6" class="ion"/><text x="268" y="141" class="ion-t">+</text>
+            <circle cx="88" cy="150" r="6" class="ion"/><text x="88" y="153" class="ion-t">+</text>
+          </g>
+          <text x="154" y="102" class="f-lbl-l">Ag⁺</text>
+
+          <!-- thickness dimension -->
+          <line x1="44" y1="82" x2="44" y2="198" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/>
+          <line x1="38" y1="80" x2="58" y2="80" class="dim" opacity=".5"/>
+          <line x1="38" y1="200" x2="58" y2="200" class="dim" opacity=".5"/>
+          <text x="30" y="140" class="f-dim" text-anchor="middle" transform="rotate(-90 30 140)">t_ox</text>
+
+          <!-- circuit: bias on Ag, Pt grounded -->
+          <path d="M300 60 H352 V124" class="wire"/>
+          <circle cx="352" cy="142" r="18" fill="#12122a" stroke="#b9f0d7" stroke-width="1.3"/>
+          <text x="352" y="138" class="f-dim" text-anchor="middle">+</text>
+          <text x="352" y="153" class="f-dim" text-anchor="middle">−</text>
+          <text x="377" y="146" class="f-lbl-l">V</text>
+          <path d="M352 160 V218 H300" class="wire"/>
+          <path d="M352 218 V232 M342 232 H362 M346 237 H358 M350 242 H354" class="wire"/>
+
+          <!-- callouts -->
+          <path d="M129 210 V258 H160" class="lead"/>
+          <text x="164" y="261" class="f-note" fill="#b9f0d7">● filament → LRS (ON)</text>
+          <path d="M226 74 V30 H250" class="lead"/>
+          <text x="254" y="33" class="f-note" fill="#b8baff">ruptured → HRS (OFF)</text>
+
+          <!-- I–V inset -->
+          <line x1="0" y1="290" x2="400" y2="290" stroke="rgba(184,186,255,.15)"/>
+          <text x="0" y="312" class="f-title">FIG.2  BIPOLAR I–V · SCHEMATIC</text>
+
+          <g>
+            <line x1="60" y1="340" x2="340" y2="340" class="gridl"/>
+            <line x1="60" y1="440" x2="340" y2="440" class="gridl"/>
+            <line x1="130" y1="326" x2="130" y2="456" class="gridl"/>
+            <line x1="270" y1="326" x2="270" y2="456" class="gridl"/>
+            <line x1="50" y1="390" x2="352" y2="390" class="axis"/>
+            <line x1="200" y1="324" x2="200" y2="460" class="axis"/>
+            <text x="356" y="394" class="f-ax">V</text>
+            <text x="206" y="330" class="f-ax">I</text>
+
+            <!-- HRS (dashed) -->
+            <path d="M200 390 L270 387 M137 393.5 L60 395.6 L200 390" class="iv-hrs"/>
+            <!-- SET jump to compliance -->
+            <path d="M270 387 V334 H340" class="iv-set"/>
+            <!-- LRS ohmic return through origin, then RESET -->
+            <path d="M340 334 H312 L200 390 L137 421.5" class="iv-lrs"/>
+            <path d="M137 421.5 V393.5" class="iv-set" stroke-dasharray="3 3"/>
+
+            <text x="276" y="366" class="f-note" fill="#b9f0d7">SET</text>
+            <text x="344" y="330" class="f-ax" text-anchor="end">I_CC</text>
+            <text x="94" y="428" class="f-note" fill="#b9f0d7">RESET</text>
+            <text x="226" y="420" class="f-ax">LRS</text>
+            <text x="66" y="410" class="f-ax">HRS</text>
+          </g>
+          <text x="0" y="476" class="f-small">Qualitative illustration, not measured data.</text>
+        </svg>
+        <figcaption>Positive bias on Ag drives Ag⁺ ions through HfO<sub>2</sub> to build a conductive filament (SET). Reverse bias dissolves it (RESET). My KMC model simulates these events one atom at a time.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION: RESEARCH =====================
+       Change the tag text "In progress" to e.g. "Published 2027" when done.
+       To add results later, add another <li> under Aims or a new <p>. -->
+  <section id="research" class="section">
+    <div class="wrap">
+      <h2><span class="idx">01</span>Research</h2>
+      <article class="card feature">
+        <div class="card-head">
+          <div>
+            <h3>Kinetic Monte Carlo simulation of Ag/HfO<sub>2</sub>/Pt CBRAM</h3>
+            <p class="meta">M.S. thesis · Lin Group, Dept. of Materials Science &amp; Engineering, NCHU · Advisor: Prof. Meng-Chang Lin</p>
+          </div>
+          <span class="tag live">● In progress</span>
+        </div>
+        <p>
+          Conductive-bridge RAM (CBRAM) stores data by growing and dissolving a nanoscale metal filament inside a
+          solid electrolyte. I am building a <strong>kinetic Monte Carlo (KMC)</strong> model of the Ag/HfO<sub>2</sub>/Pt
+          cell that tracks atomic-scale events (Ag oxidation at the active electrode, field-driven Ag<sup>+</sup> migration
+          through HfO<sub>2</sub>, and reduction and nucleation that build the filament) to connect these processes
+          to device-level switching behavior.
+        </p>
+        <div class="two-col">
+          <div>
+            <h4>Aims</h4>
+            <ul>
+              <li>Simulate filament formation (SET) and rupture (RESET)</li>
+              <li>Study how bias, temperature and oxide thickness change switching</li>
+              <li>Understand where cycle-to-cycle variability comes from</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Tools</h4>
+            <ul class="chips">
+              <li>Python</li><li>MATLAB</li><li>KMC libraries</li><li>Git</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION: EXPERIENCE =====================
+       Newest job goes FIRST. Copy this TEMPLATE for a new job:
+
+      <article class="job">
+        <div class="job-head">
+          <div>
+            <h3>Job Title</h3>
+            <p class="org">Company · Department</p>
+          </div>
+          <p class="when">Mon YYYY – Mon YYYY<br><span>City, Country</span></p>
+        </div>
+        <ul>
+          <li>What you did and the result.</li>
+        </ul>
+      </article>
+
+       Add class "highlight" (class="job highlight") to give a job the coloured side bar.
+  -->
+  <section id="experience" class="section alt">
+    <div class="wrap">
+      <h2><span class="idx">02</span>Experience</h2>
+
+      <article class="job highlight">
+        <div class="job-head">
+          <div>
+            <h3>Process Engineering Intern</h3>
+            <p class="org">Micron Technology · Thin Film / Reflow (MTB PWF TF/Reflow)</p>
+          </div>
+          <p class="when">Jul 2026 – Aug 2026<br><span>Houli, Taichung, Taiwan</span></p>
+        </div>
+        <p class="summary">Wafer warpage after reflow on pre-bonding wafers with PECVD silicon nitride and TEOS oxide films.</p>
+        <ul>
+          <li>Investigated warpage after reflow on wafers with <strong>PECVD SiN and TEOS oxide</strong> films deposited before wafer bonding.</li>
+          <li>Sampled <strong>center and edge dies</strong> across wafers and compared warpage profiles, finding both <strong>concave and convex</strong> shapes.</li>
+          <li>Identified <strong>thermal-expansion mismatch</strong> between stacked layers as the main cause: each film expands and contracts differently through the reflow thermal cycle. <strong>Edge peeling</strong> was the most common related defect.</li>
+          <li>Proposed directions to reduce warpage in future runs and presented the analysis at the final internship review, where the supervisor recognized the work.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <div>
+            <h3>Associate Technical Consultant</h3>
+            <p class="org">WNS Vuram</p>
+          </div>
+          <p class="when">Jul 2024 – Sep 2025<br><span>Chennai, India</span></p>
+        </div>
+        <ul>
+          <li>Appian developer on two client projects in my first year, building and maintaining enterprise workflow applications.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <div>
+            <h3>Network Engineer Trainee (Intern)</h3>
+            <p class="org">Tread Networks</p>
+          </div>
+          <p class="when">Nov 2023 – Feb 2024<br><span>Trichy, India</span></p>
+        </div>
+        <ul>
+          <li>Configured and optimized networking devices in live environments.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <div>
+            <h3>Research Assistant (Remote Intern)</h3>
+            <p class="org">NIT Calicut</p>
+          </div>
+          <p class="when">Sep 2021 – Feb 2022<br><span>Remote</span></p>
+        </div>
+        <ul>
+          <li>Reviewed and summarized research papers for a project on improving DC-DC converter efficiency.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION: SKILLS =====================
+       Add a skill: add <li>Skill name</li> inside the right <ul class="chips">. -->
+  <section id="skills" class="section">
+    <div class="wrap">
+      <h2><span class="idx">03</span>Skills</h2>
+      <div class="grid2c">
+        <div class="card skill-card">
+          <h3><span class="ic">FAB</span>Semiconductor process</h3>
+          <ul class="chips">
+            <li>PECVD (SiN, TEOS oxide)</li><li>Reflow</li><li>Wafer warpage analysis</li><li>Pre-bond film stacks</li><li>Defect review</li>
+          </ul>
+        </div>
+        <div class="card skill-card">
+          <h3><span class="ic">SIM</span>Modeling &amp; simulation</h3>
+          <ul class="chips">
+            <li>Kinetic Monte Carlo</li><li>Python</li><li>MATLAB</li><li>Simulink</li>
+          </ul>
+        </div>
+        <div class="card skill-card">
+          <h3><span class="ic">I/O</span>Instrumentation &amp; test</h3>
+          <ul class="chips">
+            <li>LabVIEW</li><li>Sensors &amp; DAQ</li><li>IoT systems</li><li>Data visualization</li>
+          </ul>
+        </div>
+        <div class="card skill-card">
+          <h3><span class="ic">&lt;/&gt;</span>Software</h3>
+          <ul class="chips">
+            <li>C &amp; data structures</li><li>SQL</li><li>Linux</li><li>Git / GitHub</li><li>HTML / CSS</li><li>Appian</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION: PROJECTS =====================
+       Copy this TEMPLATE for a new project:
+
+        <article class="card proj">
+          <h3>Project name</h3>
+          <p class="meta">SHORT LABEL · YEAR</p>
+          <p>One or two sentences on what it is and what you did.</p>
+        </article>
+  -->
+  <section id="projects" class="section alt">
+    <div class="wrap">
+      <h2><span class="idx">04</span>Projects</h2>
+      <div class="grid3">
+        <article class="card proj">
+          <h3>Real-time IoT wastewater monitoring</h3>
+          <p class="meta">B.E. FINAL-YEAR PROJECT</p>
+          <p>Cloud-connected sensor system that records and monitors industrial wastewater in real time.</p>
+        </article>
+        <article class="card proj">
+          <h3>Anti-drowning airbag</h3>
+          <p class="meta">YUVA SEMIFINALIST · IIT BOMBAY</p>
+          <p>Wearable with a compressed airbag that inflates on demand, using pressure sensors, GPS and GSM to send an SOS signal.</p>
+        </article>
+        <article class="card proj">
+          <h3>Eye-parameter measurement</h3>
+          <p class="meta">COMPUTER VISION</p>
+          <p>Python computer-vision tool that measures eye coordinates automatically to fit different face structures.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION: EDUCATION + AWARDS =====================
+       Add an award: copy one <li>…</li> in the Awards list.
+       Add a publication: same pattern; wrap the title in <a href="DOI link">…</a>. -->
+  <section class="section">
+    <div class="wrap grid2">
+      <div>
+        <h2><span class="idx">05</span>Education</h2>
+        <div class="edu">
+          <h3>M.S. Materials Science &amp; Engineering</h3>
+          <p class="org">National Chung Hsing University, Taichung, Taiwan</p>
+          <p class="meta">Expected Jan 2028 · Lin Group (Prof. Meng-Chang Lin)</p>
+        </div>
+        <div class="edu">
+          <h3>B.E. Electronics &amp; Instrumentation Engineering</h3>
+          <p class="org">Sri Ramakrishna Engineering College, Coimbatore, India</p>
+          <p class="meta">2019 – 2023 · CGPA 8.42 / 10</p>
+        </div>
+      </div>
+      <div>
+        <h2><span class="idx">06</span>Awards</h2>
+        <ul class="plain">
+          <li><strong>Semifinalist</strong>, YUVA Innovators Challenge 2021, IIT Bombay</li>
+          <li><strong>e-Yantra</strong> robotics program (IIT Bombay, MoE): completed 3 levels</li>
+          <li><strong>Amazon ML Challenge</strong>, participant</li>
+          <li><strong>Cambridge BEC Preliminary</strong>, B1 (155 / 175)</li>
+          <li><strong>MathWorks Onramps</strong> (100%): MATLAB, Signal Processing, Image Processing, Machine Learning</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION: CONTACT ===================== -->
+  <section id="contact" class="section contact">
+    <div class="wrap">
+      <h2><span class="idx">07</span>Contact</h2>
+      <p>Interested in <strong>emerging memory, thin-film processing and device reliability</strong>. Happy to talk research, semiconductors or collaboration.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:sriramanan646@gmail.com">sriramanan646@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/sri-ramanan" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="assets/Resume-Sriramanan-N.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="footer-bar">
+  <footer class="wrap footer">
+    <p>© 2026 Sriramanan Navaneetha Krishnan · Built with HTML &amp; CSS · Hosted on GitHub Pages</p>
+  </footer>
+</div>
+
+<!-- Back-to-top button: appears after scrolling 600px (number in the script below) -->
+<a href="#top" class="to-top" aria-label="Back to top" data-tip="Back to top">↑</a>
+<script>
+  const toTop = document.querySelector('.to-top');
+  const onScroll = () => toTop.classList.toggle('show', window.scrollY > 600);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+</script>
+
+</body>
+</html>

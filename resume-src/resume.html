@@ -1,0 +1,119 @@
+<!doctype html>
+<!--
+  RESUME SOURCE. Edit the text below, then run  ./build-resume.sh
+  to rebuild assets/Resume-Sriramanan-N.pdf (the file the website links to).
+  Keep it to ONE page: the build script warns you if it spills over.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Resume - Sriramanan Navaneetha Krishnan</title>
+<style>
+  @page { size: A4; margin: 11mm 13mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; color: #16202a; font-size: 9.4pt; line-height: 1.34; }
+  a { color: #0b6e7f; text-decoration: none; }
+  header { text-align: center; margin-bottom: 7pt; }
+  h1 { font-size: 20pt; margin: 0 0 1pt; letter-spacing: .02em; }
+  .zh { font-weight: 500; font-size: 14pt; color: #5a6672; letter-spacing: .08em; margin-left: 4pt; }
+  .tagline { margin: 0 0 3pt; color: #2d3a46; font-size: 10pt; }
+  .contact { margin: 0; font-size: 9pt; color: #5a6672; }
+  .contact span + span::before { content: "·"; margin: 0 6pt; color: #9aa3ab; }
+  h2 { font-size: 10.5pt; color: #0b6e7f; text-transform: uppercase; letter-spacing: .08em; border-bottom: 1px solid #c9d3d8; padding-bottom: 1.5pt; margin: 7pt 0 3pt; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8pt; }
+  .row b { font-size: 10pt; }
+  .right { white-space: nowrap; font-weight: 600; font-size: 9.2pt; }
+  .sub { color: #5a6672; font-style: italic; }
+  .entry { margin-bottom: 5pt; }
+  ul { margin: 1.5pt 0 0; padding-left: 13pt; }
+  li { margin-bottom: 1pt; }
+  .skills { display: grid; grid-template-columns: 44mm 1fr; row-gap: 1.5pt; }
+  .skills dt { font-weight: 600; }
+  .skills dd { margin: 0; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>SRIRAMANAN NAVANEETHA KRISHNAN <span class="zh" lang="zh-Hant">陳斯然</span></h1>
+  <p class="tagline">M.S. Materials Science &amp; Engineering · Semiconductor Memory (CBRAM) · Process Engineering</p>
+  <p class="contact">
+    <span>Taichung, Taiwan</span>
+    <span><a href="mailto:sriramanan646@gmail.com">sriramanan646@gmail.com</a></span>
+    <span><a href="https://sriramanan2002.github.io">sriramanan2002.github.io</a></span>
+    <span><a href="https://www.linkedin.com/in/sri-ramanan">linkedin.com/in/sri-ramanan</a></span>
+  </p>
+</header>
+
+<h2>Education</h2>
+<div class="entry">
+  <div class="row"><b>M.S. Materials Science &amp; Engineering, National Chung Hsing University (NCHU)</b><span class="right">Expected Jan 2028</span></div>
+  <div class="sub">Taichung, Taiwan · Lin Group, advisor Prof. Meng-Chang Lin</div>
+</div>
+<div class="entry">
+  <div class="row"><b>B.E. Electronics &amp; Instrumentation Engineering, Sri Ramakrishna Engineering College</b><span class="right">2019 – 2023</span></div>
+  <div class="sub">Coimbatore, India · CGPA 8.42 / 10</div>
+</div>
+
+<h2>Research</h2>
+<div class="entry">
+  <div class="row"><b>Kinetic Monte Carlo Simulation of Ag/HfO<sub>2</sub>/Pt CBRAM</b><span class="right">M.S. thesis · In progress</span></div>
+  <ul>
+    <li>Building a kinetic Monte Carlo (KMC) model of conductive-bridge RAM that tracks Ag oxidation, field-driven Ag<sup>+</sup> migration through HfO<sub>2</sub>, and reduction/nucleation during filament formation.</li>
+    <li>Aim: simulate SET/RESET switching and study how bias, temperature and oxide thickness affect filament growth, rupture and variability. Tools: Python, MATLAB, KMC libraries.</li>
+  </ul>
+</div>
+
+<h2>Experience</h2>
+<div class="entry">
+  <div class="row"><b>Process Engineering Intern, Micron Technology</b><span class="right">Jul 2026 – Aug 2026</span></div>
+  <div class="row sub"><span>Thin Film / Reflow (MTB PWF TF/Reflow)</span><span>Houli, Taichung, Taiwan</span></div>
+  <ul>
+    <li>Investigated post-reflow wafer warpage on pre-bonding wafers with PECVD SiN and TEOS oxide films.</li>
+    <li>Sampled center and edge dies and compared warpage profiles, finding both concave and convex shapes.</li>
+    <li>Identified thermal-expansion mismatch between stacked layers as the main cause; edge peeling was the most common defect.</li>
+    <li>Proposed warpage-reduction directions and presented the analysis at the final review; recognized by the supervisor.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><b>Associate Technical Consultant, WNS Vuram</b><span class="right">Jul 2024 – Sep 2025</span></div>
+  <div class="sub">Chennai, India</div>
+  <ul><li>Appian developer on two client projects in the first year, building and maintaining enterprise workflow applications.</li></ul>
+</div>
+<div class="entry">
+  <div class="row"><b>Network Engineer Trainee (Intern), Tread Networks</b><span class="right">Nov 2023 – Feb 2024</span></div>
+  <div class="sub">Trichy, India</div>
+  <ul><li>Configured and optimized networking devices in live environments.</li></ul>
+</div>
+<div class="entry">
+  <div class="row"><b>Research Assistant (Remote Intern), NIT Calicut</b><span class="right">Sep 2021 – Feb 2022</span></div>
+  <ul><li>Reviewed and summarized research papers for a project on improving DC-DC converter efficiency.</li></ul>
+</div>
+
+<h2>Skills</h2>
+<dl class="skills">
+  <dt>Semiconductor process</dt><dd>PECVD (SiN, TEOS oxide), reflow, wafer warpage analysis, pre-bond film stacks, defect review</dd>
+  <dt>Modeling &amp; simulation</dt><dd>Kinetic Monte Carlo, Python, MATLAB, Simulink</dd>
+  <dt>Instrumentation &amp; test</dt><dd>LabVIEW, sensors &amp; data acquisition, IoT systems, data visualization</dd>
+  <dt>Software</dt><dd>C &amp; data structures, SQL, Linux, Git/GitHub, HTML/CSS, Appian</dd>
+</dl>
+
+<h2>Projects</h2>
+<div class="entry">
+  <div class="row"><b>Real-time IoT Wastewater Monitoring</b><span class="right">B.E. final-year project</span></div>
+  <ul><li>Cloud-connected sensor system that records and monitors industrial wastewater in real time.</li></ul>
+</div>
+<div class="entry">
+  <div class="row"><b>Anti-Drowning Airbag</b><span class="right">YUVA Innovators Challenge semifinalist</span></div>
+  <ul><li>Wearable airbag that inflates on demand; pressure sensors, GPS and GSM modules send an SOS signal.</li></ul>
+</div>
+
+<h2>Awards &amp; Certifications</h2>
+<ul>
+  <li>Semifinalist, YUVA Innovators Challenge 2021 (IIT Bombay) · e-Yantra robotics program (IIT Bombay), 3 levels</li>
+  <li>Amazon ML Challenge participant · Cambridge BEC Preliminary, B1 (155/175)</li>
+  <li>MathWorks Onramps, 100%: MATLAB, Signal Processing, Image Processing, Machine Learning</li>
+</ul>
+
+</body>
+</html>
